@@ -16,6 +16,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RESUME_MAIN = os.path.join(ROOT, "resume", "resume.tex")
 RESUME_DIR = os.path.join(ROOT, "resume", "resume")
 INDEX = os.path.join(ROOT, "index.html")
 ASSET_MAP = os.path.join(ROOT, "tools", "asset-map.json")
@@ -170,6 +171,9 @@ def load(name):
 
 
 def extract():
+    with open(RESUME_MAIN, encoding="utf-8") as handle:
+        main_source = strip_comments(handle.read())
+    headline, = next(read_macros(main_source, "position", 1))
     summary = to_text(read_env(load("summary.tex"), "cvparagraph"))
 
     skills = [
@@ -217,6 +221,7 @@ def extract():
         })
 
     return {
+        "headline": to_text(headline),
         "summary": summary,
         "skills": skills,
         "experience": experience,

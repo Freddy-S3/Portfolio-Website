@@ -1,16 +1,16 @@
 {
-  "summary": "Senior Full Stack Software Engineer and designated technical lead for AI-driven engineering acceleration, with 7+ years building production systems across .NET, Python, Vue, and AWS. At Morningstar, architected the team's AI-assisted engineering harness, worked with MCP (Model Context Protocol) servers, and owned an LLM-driven audio feature using Amazon Bedrock and Polly. Owns delivery end to end across distributed systems, REST and GraphQL APIs, Harness CI/CD, and cloud infrastructure.",
+  "headline": "Senior Full Stack Software Engineer | Applied AI & Agent Harness Engineering",
+  "summary": "Software engineer with 7+ years building production systems. I taught myself software engineering, cloud architecture, and AI, and I keep learning by building. My latest project is a working AI software factory that takes queued tasks through automated checks to pull request handoff. I went from roughly 2 development tasks a week to 10 without a drop in code quality.",
   "skills": [
     {
       "category": "AI & Agentic",
       "items": [
+        "AI Software Factories",
+        "Agent Harness Engineering",
         "LLM Orchestration",
-        "Bedrock",
-        "MCP (Model Context Protocol)",
-        "Agentic Harnesses",
-        "Prompt Engineering",
-        "Answer Engine Optimization (AEO)",
-        "SEO"
+        "Amazon Bedrock",
+        "Model Context Protocol (MCP)",
+        "Prompt Engineering"
       ]
     },
     {
@@ -58,16 +58,16 @@
   ],
   "experience": [
     {
-      "title": "Senior Full Stack Software Engineer",
+      "title": "Senior Full Stack Software Engineer | Applied AI & Agent Harness Engineering",
       "organization": "Morningstar",
       "location": "Toronto, Canada",
       "dates": "January 2025 - PRESENT",
       "bullets": [
-        "Designated lead for AI-driven engineering acceleration: architected the team's AI-assisted engineering harness (skill files, scoped context and token budgets, operating-mode guardrails) and mentored senior and principal engineers onto it as their default workflow.",
-        "Technical SME for MCP (Model Context Protocol) server architecture, from proposal through production release.",
-        "Owned end-to-end delivery of an AI audio feature: .NET services on AWS Bedrock and Polly for LLM-driven SSML synthesis, plus the Vue UI shipping transcript and smart-summary output.",
-        "Built a GraphQL API over a knowledge graph, improving content discoverability across the platform.",
-        "Designed Harness CI/CD pipelines in YAML for AWS Lambda and ECS deploys, cutting deployment time.",
+        "Launched a production AI workflow that turns Jira tickets into about 10 draft pull requests per month. Coached about 5 senior and principal engineers to adopt it as their default workflow.",
+        "Cut monthly AI token use by about 67% while maintaining code quality by tuning model selection and reasoning settings.",
+        "Guided Model Context Protocol (MCP) server architecture from proposal to production as the technical subject matter expert.",
+        "Shipped an LLM-powered audio feature with transcripts and smart summaries, owning the .NET services on Amazon Bedrock and Polly and the Vue interface.",
+        "Built reusable AI agent skills for drafting wiki documentation and guiding coding tasks, with human review at the planning and QA stages.",
         "Built an automated Playwright test suite covering smoke, unit, and integration tests."
       ]
     },
@@ -87,7 +87,7 @@
       "location": "Tokyo, Japan",
       "dates": "August 2018 - August 2019",
       "bullets": [
-        "Taught 1,000+ elementary and 500 middle school students, adapting curriculum using self-taught Japanese (JLPT N2)."
+        "Taught 1,500+ elementary and middle school students in Japan and adapted lessons using self-taught Japanese (JLPT N2)."
       ]
     }
   ],
@@ -106,12 +106,6 @@
       "event": "AWS Training and Certification",
       "location": "",
       "date": "2026"
-    },
-    {
-      "award": "AWS Certified AI Practitioner",
-      "event": "AWS Training and Certification",
-      "location": "",
-      "date": "2025"
     },
     {
       "award": "Google Cloud Certified: Professional Cloud Architect",
@@ -134,11 +128,12 @@
   ],
   "projects": [
     {
-      "title": "Agentic Engineering Harness",
+      "title": "AI Software Factory & Agent Harness",
       "url": "https://github.com/Freddy-S3/agent-agnostic-harness",
       "bullets": [
-        "Provider-neutral harness for autonomous coding agents across Copilot, Claude Code, and Codex: operating modes for supervised vs. unattended posture, plus a usage-limit-aware queue that resumes after rate-limit resets.",
-        "Concurrency and recovery model for parallel agents: exclusive working-tree claims with heartbeats and stale-claim takeover, git-worktree isolation, and compare-and-swap writes to shared state - enforced by a pre-commit hook that rejects an unclaimed agent write, with task state journaled before each risky step so an interrupted run resumes deterministically."
+        "Built a working AI software factory on a provider-neutral harness for Claude Code, GitHub Copilot, and Codex.",
+        "Takes queued tasks through implementation and automated checks to pull request handoff, with isolated Git worktrees and checkpoints for recovery.",
+        "Built a replay evaluator that reruns representative tasks and records whether each run met its expected outcome and how long it took."
       ]
     },
     {

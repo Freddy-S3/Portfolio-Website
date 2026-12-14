@@ -6,32 +6,32 @@ Character counts against LinkedIn's limits are noted inline.
 ## Headline
 
 ```
-Senior Full Stack Software Engineer
+Senior Full Stack Software Engineer | Applied AI & Agent Harness Engineering
 ```
-  <!-- 35 / 220 chars - OK -->
+  <!-- 76 / 220 chars - OK -->
 
 ## About
 
 ```
-Senior Full Stack Software Engineer and designated technical lead for AI-driven engineering acceleration, with 7+ years building production systems across .NET, Python, Vue, and AWS. At Morningstar, architected the team's AI-assisted engineering harness, worked with MCP (Model Context Protocol) servers, and owned an LLM-driven audio feature using Amazon Bedrock and Polly. Owns delivery end to end across distributed systems, REST and GraphQL APIs, Harness CI/CD, and cloud infrastructure.
+Software engineer with 7+ years building production systems. I taught myself software engineering, cloud architecture, and AI, and I keep learning by building. My latest project is a working AI software factory that takes queued tasks through automated checks to pull request handoff. I went from roughly 2 development tasks a week to 10 without a drop in code quality.
 ```
-  <!-- 491 / 2600 chars - OK -->
+  <!-- 369 / 2600 chars - OK -->
 
 ## Experience
 
-### Senior Full Stack Software Engineer - Morningstar
+### Senior Full Stack Software Engineer | Applied AI & Agent Harness Engineering - Morningstar
 
 Toronto, Canada | 2025-01 to Present
 
 ```
-- Designated lead for AI-driven engineering acceleration: architected the team's AI-assisted engineering harness (skill files, scoped context and token budgets, operating-mode guardrails) and mentored senior and principal engineers onto it as their default workflow.
-- Technical SME for MCP (Model Context Protocol) server architecture, from proposal through production release.
-- Owned end-to-end delivery of an AI audio feature: .NET services on AWS Bedrock and Polly for LLM-driven SSML synthesis, plus the Vue UI shipping transcript and smart-summary output.
-- Built a GraphQL API over a knowledge graph, improving content discoverability across the platform.
-- Designed Harness CI/CD pipelines in YAML for AWS Lambda and ECS deploys, cutting deployment time.
+- Launched a production AI workflow that turns Jira tickets into about 10 draft pull requests per month. Coached about 5 senior and principal engineers to adopt it as their default workflow.
+- Cut monthly AI token use by about 67% while maintaining code quality by tuning model selection and reasoning settings.
+- Guided Model Context Protocol (MCP) server architecture from proposal to production as the technical subject matter expert.
+- Shipped an LLM-powered audio feature with transcripts and smart summaries, owning the .NET services on Amazon Bedrock and Polly and the Vue interface.
+- Built reusable AI agent skills for drafting wiki documentation and guiding coding tasks, with human review at the planning and QA stages.
 - Built an automated Playwright test suite covering smoke, unit, and integration tests.
 ```
-  <!-- 851 / 2000 chars - OK -->
+  <!-- 818 / 2000 chars - OK -->
 
 ### Software Engineer - Santoku Corporation / Rimm.ai
 
@@ -48,53 +48,51 @@ Toronto, Canada | 2019-08 to 2025-01
 Tokyo, Japan | 2018-08 to 2019-08
 
 ```
-- Taught 1,000+ elementary and 500 middle school students, adapting curriculum using self-taught Japanese (JLPT N2).
+- Taught 1,500+ elementary and middle school students in Japan and adapted lessons using self-taught Japanese (JLPT N2).
 ```
-  <!-- 116 / 2000 chars - OK -->
+  <!-- 120 / 2000 chars - OK -->
 
 ## Skills
 
 LinkedIn allows 50 skills. Add in this order - the first three show on your profile.
 
-1. LLM Orchestration
-2. Bedrock
-3. MCP
-4. Agentic Harnesses
-5. Prompt Engineering
-6. Answer Engine Optimization
-7. SEO
-8. Python
-9. Go
-10. Java
-11. C#
-12. TypeScript
-13. JavaScript
-14. SQL
-15. PowerShell
-16. Bash
-17. Gremlin
-18. Microservices
-19. Distributed Systems
-20. REST
-21. GraphQL
-22. .NET
-23. Spring Boot
-24. Vue 3
-25. Test Automation
-26. Tableau
-27. Graph Databases
-28. AWS
-29. GCP
-30. Docker
-31. Kubernetes
-32. Terraform
-33. CI/CD
-34. IaC
+1. AI Software Factories
+2. Agent Harness Engineering
+3. LLM Orchestration
+4. Amazon Bedrock
+5. Model Context Protocol
+6. Prompt Engineering
+7. Python
+8. Go
+9. Java
+10. C#
+11. TypeScript
+12. JavaScript
+13. SQL
+14. PowerShell
+15. Bash
+16. Gremlin
+17. Microservices
+18. Distributed Systems
+19. REST
+20. GraphQL
+21. .NET
+22. Spring Boot
+23. Vue 3
+24. Test Automation
+25. Tableau
+26. Graph Databases
+27. AWS
+28. GCP
+29. Docker
+30. Kubernetes
+31. Terraform
+32. CI/CD
+33. IaC
 
 ## Licenses & certifications
 
 - **AWS Certified Machine Learning Engineer - Associate** - AWS Training and Certification, issued 2026
-- **AWS Certified AI Practitioner** - AWS Training and Certification, issued 2025
 - **Google Cloud Certified: Professional Cloud Architect** - Google Cloud Certification, issued 2024
 - **AWS Certified Solutions Architect - Professional** - AWS Training and Certification, issued 2023
 
@@ -105,8 +103,9 @@ LinkedIn allows 50 skills. Add in this order - the first three show on your prof
 
 ## Projects
 
-- **Agentic Engineering Harness** (https://github.com/Freddy-S3/agent-agnostic-harness)
-  - Provider-neutral harness for autonomous coding agents across Copilot, Claude Code, and Codex: operating modes for supervised vs. unattended posture, plus a usage-limit-aware queue that resumes after rate-limit resets.
-  - Concurrency and recovery model for parallel agents: exclusive working-tree claims with heartbeats and stale-claim takeover, git-worktree isolation, and compare-and-swap writes to shared state - enforced by a pre-commit hook that rejects an unclaimed agent write, with task state journaled before each risky step so an interrupted run resumes deterministically.
+- **AI Software Factory & Agent Harness** (https://github.com/Freddy-S3/agent-agnostic-harness)
+  - Built a working AI software factory on a provider-neutral harness for Claude Code, GitHub Copilot, and Codex.
+  - Takes queued tasks through implementation and automated checks to pull request handoff, with isolated Git worktrees and checkpoints for recovery.
+  - Built a replay evaluator that reruns representative tasks and records whether each run met its expected outcome and how long it took.
 - **Portfolio Site & Resume Pipeline** (https://freddyshaikh.com)
   - Single-source-of-truth pipeline: Python generators cascade one LaTeX source into the site, the PDF, and ATS / JSON Resume / LinkedIn exports, CI-verified with Playwright.
