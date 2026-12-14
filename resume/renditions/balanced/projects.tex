@@ -4,13 +4,14 @@
 
   \cventry
     {}
-    {Agentic Engineering Harness (\href{https://github.com/Freddy-S3/agent-agnostic-harness}{GitHub})}
+    {AI Software Factory \& Agent Harness (\href{https://github.com/Freddy-S3/agent-agnostic-harness}{GitHub})}
     {}
     {}
     {
       \begin{cvitems}
-        \cvitemx{Provider-neutral harness for autonomous coding agents across Copilot, Claude Code, and Codex: operating modes for supervised vs. unattended posture, plus a usage-limit-aware queue that resumes after rate-limit resets.}
-        \cvitemx{Concurrency and recovery model for parallel agents: exclusive working-tree claims with heartbeats and stale-claim takeover, git-worktree isolation, and compare-and-swap writes to shared state - enforced by a pre-commit hook that rejects an unclaimed agent write, with task state journaled before each risky step so an interrupted run resumes deterministically.}
+        \cvitemx{Built a working AI software factory on a provider-neutral harness for Claude Code, GitHub Copilot, and Codex.}
+        \cvitemx{Takes queued tasks through implementation and automated checks to pull request handoff, with isolated Git worktrees and checkpoints for recovery.}
+        \cvitemx{Built a replay evaluator that reruns representative tasks and records whether each run met its expected outcome and how long it took.}
       \end{cvitems}
     }
 

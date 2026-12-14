@@ -29,7 +29,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "exports")
 
 NAME = "Freddy Shaikh"
-HEADLINE = "Senior Full Stack Software Engineer"
 LOCATION = "Toronto, Canada"
 EMAIL = "shaikhfh1@gmail.com"
 PHONE = "+1 (437) 267-3291"
@@ -66,7 +65,7 @@ def certifications(data):
 
 
 def build_txt(data):
-    out = [NAME, HEADLINE, "%s | %s | %s" % (LOCATION, PHONE, EMAIL),
+    out = [NAME, data["headline"], "%s | %s | %s" % (LOCATION, PHONE, EMAIL),
            "%s | %s | %s" % (SITE, LINKEDIN, GITHUB), "", rule(), "SUMMARY", rule(), "",
            data["summary"], ""]
 
@@ -140,7 +139,7 @@ def build_jsonresume(data):
         "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
         "basics": {
             "name": NAME,
-            "label": HEADLINE,
+            "label": data["headline"],
             "email": EMAIL,
             "phone": PHONE,
             "url": SITE,
@@ -216,10 +215,11 @@ def budget(label, text):
 
 
 def build_linkedin(data):
+    headline = data["headline"]
     out = ["# LinkedIn paste sheet", "",
            "Generated from `resume/resume/*.tex`. Do not edit by hand - rerun `py tools/resume_export.py`.",
            "Character counts against LinkedIn's limits are noted inline.", "",
-           "## Headline", "", "```", HEADLINE, "```", budget("Headline", HEADLINE), "",
+           "## Headline", "", "```", headline, "```", budget("Headline", headline), "",
            "## About", "", "```", data["summary"], "```", budget("About", data["summary"]), ""]
 
     out += ["## Experience", ""]
