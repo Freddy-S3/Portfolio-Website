@@ -24,14 +24,14 @@ Software engineer with 7+ years building production systems. I taught myself sof
 Toronto, Canada | 2025-01 to Present
 
 ```
-- Designated lead for a production AI software factory workflow that increased developer output 5× without increasing bug incidents. Coached five senior and two principal engineers to adopt it as their default workflow.
+- Designated lead for a production AI software factory workflow that increased developer story point output 5× without increasing bug incidents. Coached five senior and two principal engineers to adopt it as their default workflow.
 - Won a company-wide hackathon against 50 other participants with a text-to-speech prototype. Led it into production, owning the .NET services on Amazon Bedrock and Polly and the Vue interface for audio, transcripts, and smart summaries.
 - Cut monthly AI token use by about 67% while maintaining code quality by tuning model selection and reasoning settings.
 - Built an AI agent orchestrator that guides coding tasks, pauses for human review at planning and QA, and drafts wiki documentation at closeout.
 - Built three automated Playwright test suites covering smoke, unit, and integration tests.
 - Drove Model Context Protocol (MCP) server architecture from proposal to production as the technical subject matter expert.
 ```
-  <!-- 941 / 2000 chars - OK -->
+  <!-- 953 / 2000 chars - OK -->
 
 ### Software Engineer - Santoku Corporation / Rimm.ai
 
