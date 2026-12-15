@@ -24,14 +24,14 @@ Software engineer with 7+ years building production systems. I taught myself sof
 Toronto, Canada | 2025-01 to Present
 
 ```
-- Launched a production AI workflow that turns Jira tickets into about 10 draft pull requests per month. Coached about 5 senior and principal engineers to adopt it as their default workflow.
+- Designated lead for a production AI workflow that increased developer output 5× without increasing bug incidents. Coached five senior and two principal engineers to adopt it as their default workflow.
 - Cut monthly AI token use by about 67% while maintaining code quality by tuning model selection and reasoning settings.
-- Guided Model Context Protocol (MCP) server architecture from proposal to production as the technical subject matter expert.
+- Drove Model Context Protocol (MCP) server architecture from proposal to production as the technical subject matter expert.
 - Shipped an LLM-powered audio feature with transcripts and smart summaries, owning the .NET services on Amazon Bedrock and Polly and the Vue interface.
 - Built reusable AI agent skills for drafting wiki documentation and guiding coding tasks, with human review at the planning and QA stages.
 - Built an automated Playwright test suite covering smoke, unit, and integration tests.
 ```
-  <!-- 818 / 2000 chars - OK -->
+  <!-- 829 / 2000 chars - OK -->
 
 ### Software Engineer - Santoku Corporation / Rimm.ai
 
